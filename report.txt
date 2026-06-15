@@ -1,0 +1,19 @@
+Objective: Created an end-to-end Azure Data Pipeline using Azure Blob Storage and Azure Data Factory.
+
+Implementation:
+
+Created Resource Group.
+Created Storage Account with source and destination containers.
+Uploaded Superstore CSV file to Blob Storage.
+Created Azure Data Factory.
+Configured Blob Storage Linked Service.
+Created source and destination datasets.
+Used Get Metadata activity to validate source file properties.
+Used Copy Data activity to copy CSV from source container to destination container.
+Executed pipeline successfully using Debug.
+Monitored execution in ADF Monitor.
+Verified output file in destination container.
+Configured IAM access roles.
+
+Result: Data was successfully copied from Source Blob Container to Destination Blob Container through Azure Data Factory
+ and metadata validation completed successfully.
